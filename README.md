@@ -6,7 +6,7 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Software Associate (AI/ML)** and **Full Stack Developer** with **1+ years of experience** building scalable web applications, AI-powered workflows, and secure authentication systems using **Python, Node.js, React, and TypeScript**.
+I'm a **Software Associate — Full Stack Developer (AI/ML)** with **1+ years of experience** building scalable web applications, AI-powered workflows, and secure authentication systems using **Python, Node.js, React, and TypeScript**.
 
 I enjoy turning complex requirements into clean, maintainable, and production-ready solutions across:
 
