@@ -142,11 +142,6 @@ I enjoy turning complex requirements into clean, maintainable, and production-re
 
 - Developed scalable backend services and APIs for inventory management, billing, order processing, and real-time reporting in high-volume transaction workflows.
 
-#### 💪 Aesthetic Fitness — Fitness Management Application
-
-`React` · `TypeScript` · `Node.js` · `Express.js` · `PostgreSQL` · `OpenAI` · `JWT` · `RBAC`
-
-- Built RESTful APIs with **JWT authentication**, role-based access control, **PostgreSQL** query optimization, structured logging, validation, and **OpenAI** integration for user onboarding and workout tracking.
 
 ---
 
