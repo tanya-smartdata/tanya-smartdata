@@ -177,6 +177,6 @@ I enjoy turning complex requirements into clean, maintainable, and production-re
 
 ---
 
-**"Engineering every layer of intelligent products—from RAG pipelines, real-time 3D voice AI, and biometric security to clean, scalable, production-ready full-stack systems."**
+## "Engineering every layer of intelligent products—from RAG pipelines, real-time 3D voice AI, and biometric security to clean, scalable, production-ready full-stack systems."
 
 
