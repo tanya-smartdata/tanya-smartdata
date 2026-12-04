@@ -1,6 +1,21 @@
-# Hi there 👋, I'm Tanya Shree
+# Hi there 👋, I'm Tanya Shree 
 
-### Software Associate (AI/ML) | Full Stack Developer (React, Node.js, Python)
+### Software Associate 
+
+### Full Stack Developer (React · Node.js · TypeScript) | (AI/ML · Python · RAG · Voice AI · 3D Avatars)
+
+<p align="left">
+  <a href="mailto:tanyashree@smartdatainc.net">
+    <img src="https://img.shields.io/badge/Email-tanyashree%40smartdatainc.net-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/tanya-shree0209">
+    <img src="https://img.shields.io/badge/LinkedIn-tanya--shree0209-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/tanya-smartdata">
+    <img src="https://img.shields.io/badge/GitHub-tanya--smartdata-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=tanya-smartdata&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+</p>
 
 ---
 
@@ -87,27 +102,51 @@ I enjoy turning complex requirements into clean, maintainable, and production-re
 
 ---
 
-## 💼 Experience & Featured Projects
+## 🔥 Featured Projects
 
-### Software Associate (AI/ML)
+#### 🎙️ 3D Interactive AI Voice Companion Avatar
 
-- ✅ **3D Interactive AI Voice Companion Avatar**
-  Built a 60fps real-time 3D AI voice companion using **React, TypeScript, Three.js (React Three Fiber), Node.js/Express, and Vapi WebRTC**, orchestrating **Deepgram** (`nova-2`) STT, **OpenAI** (`gpt-4o-mini`), and **ElevenLabs** neural TTS with backend webhooks for dynamic per-session prompt memory and tool calling. Engineered procedural skeletal gestures (waving, thinking poses, breathing), multi-joint head/neck motion, autonomous eye saccades/blinks, **24 ARKit facial expression presets** via zero-latency client-side sentiment classification, and a **15-viseme real-time lip-sync engine** synchronized to streaming WebRTC transcripts.
+`React` · `TypeScript` · `Three.js (R3F)` · `Node.js` · `Express` · `Vapi WebRTC` · `OpenAI GPT-4o-mini` · `Deepgram` · `ElevenLabs`
 
-- ✅ **LegitimatelyU — Biometric Identity & Authentication Platform**
-  Built an SSO & identity platform with TOTP MFA (`otplib` with drift window, replay protection, and in-memory secret decryption), passwordless QR login synced via Socket.IO/WebSockets, OAuth 2.0 token exchange, face recognition screens (MediaPipe & `face-api.js`), AWS Lex V2 chatbot, S3 storage, and Dockerized Node.js/Express/MySQL services.
+- Built a full-stack real-time voice AI companion orchestrating low-latency **Deepgram** (`nova-2`) STT, **OpenAI** (`gpt-4o-mini`), and **ElevenLabs** neural TTS via the **Vapi WebRTC SDK**.
+- Designed backend webhooks and tool-calling endpoints (`/api/vapi/webhook`, `/api/vapi/call/web`) for dynamic per-session prompt memory, live transcript streaming, and server-side function execution.
+- Engineered a 60fps **Three.js / React Three Fiber** avatar with procedural skeletal gestures (waving, thinking poses, breathing), multi-joint head/neck motion, autonomous eye blinks/saccades, and **24 ARKit facial expression presets** driven by zero-latency sentiment classification.
+- Developed a **15-viseme real-time lip-sync engine** using custom English grapheme-to-viseme rules, jaw coarticulation, and live audio volume gating synchronized to streaming WebRTC transcripts.
 
-- ✅ **JunaDine — Multi-Branch Restaurant & AI Voice Ordering Platform**
-  Built role-based access control (admins, managers, staff), online ordering, delivery, dine-in, and OpenTable table reservations. Integrated AI voice ordering and automated call handling with **Vapi** and **Twilio**, backed by Node.js, PostgreSQL, React, TypeScript, and TanStack Query.
+#### 🔐 LegitimatelyU — Biometric Identity & Authentication Platform
 
-- ✅ **smartData Portfolio RAG — Intelligent Document Search & Q&A**
-  Designed and implemented a Retrieval-Augmented Generation (RAG) pipeline with document ingestion, text chunking, embedding generation, and **FAISS** vector storage. Tuned cosine similarity retrieval and prompt engineering with a **FastAPI** backend and **React.js + Tailwind CSS** frontend.
+`Node.js` · `Express.js` · `MySQL` · `Sequelize` · `React` · `Redux Toolkit` · `Socket.IO` · `TOTP (otplib)` · `OAuth 2.0` · `AWS (Lex V2, S3)` · `MediaPipe` · `Docker`
 
-- ✅ **Ecommerce POS (i-key) — Point-of-Sale System**
-  Developed scalable APIs and backend services for inventory management, billing, order processing, and reporting using Node.js, Express.js, PostgreSQL, React.js, and TypeScript.
+- Built an enterprise SSO and identity platform supporting multi-factor login, passwordless QR login synced across devices via **Socket.IO / WebSockets**, and **OAuth 2.0** token exchange.
+- Implemented RFC 6238 **TOTP MFA** (`otplib`) with clock-drift tolerance, replay protection, and in-memory secret decryption, backed by Joi validation, Helmet, and rate limiting.
+- Integrated face recognition screens using **MediaPipe** and `face-api.js`, **AWS Lex V2** chatbot, **S3** file storage, and containerized backend services with **Docker**.
 
-- ✅ **Aesthetic Fitness — Fitness Management Application**
-  Built RESTful APIs with JWT authentication, RBAC, PostgreSQL query optimization, validation, structured logging, and OpenAI integration.
+#### 🍽️ JunaDine — Multi-Branch Restaurant & AI Voice Ordering Platform
+
+`React` · `TypeScript` · `TanStack Query` · `Node.js` · `PostgreSQL` · `Vapi` · `Twilio` · `OpenTable`
+
+- Built a multi-branch restaurant management platform with role-based access control (admins, managers, staff), online ordering, delivery, dine-in, and **OpenTable** table reservations.
+- Integrated **AI voice ordering** and automated call-handling workflows using **Vapi** and **Twilio**.
+- Optimized **PostgreSQL** schemas and REST APIs for branches, menus, orders, and reservations alongside **TanStack Query** caching on the frontend.
+
+#### 🧠 smartData Portfolio RAG — Intelligent Document Search & Q&A
+
+`Python` · `FastAPI` · `FAISS` · `LLMs` · `RAG` · `React` · `Tailwind CSS`
+
+- Designed and implemented a **Retrieval-Augmented Generation (RAG)** pipeline for intelligent document search and Q&A.
+- Built document ingestion, text chunking, embedding generation, and **FAISS** vector storage, tuning cosine similarity retrieval and prompt engineering for high-accuracy responses.
+
+#### 🛒 Ecommerce POS (i-key) — Point-of-Sale System
+
+`Node.js` · `Express.js` · `PostgreSQL` · `React` · `TypeScript` · `REST APIs`
+
+- Developed scalable backend services and APIs for inventory management, billing, order processing, and real-time reporting in high-volume transaction workflows.
+
+#### 💪 Aesthetic Fitness — Fitness Management Application
+
+`React` · `TypeScript` · `Node.js` · `Express.js` · `PostgreSQL` · `OpenAI` · `JWT` · `RBAC`
+
+- Built RESTful APIs with **JWT authentication**, role-based access control, **PostgreSQL** query optimization, structured logging, validation, and **OpenAI** integration for user onboarding and workout tracking.
 
 ---
 
@@ -143,6 +182,6 @@ I enjoy turning complex requirements into clean, maintainable, and production-re
 
 ---
 
-### "Building clean, maintainable, and intelligent applications from AI pipelines to production-ready full stack systems."
+***"Engineering every layer of intelligent products—from RAG pipelines, real-time 3D voice AI, and biometric security to clean, scalable, production-ready full-stack systems."***
 
 
