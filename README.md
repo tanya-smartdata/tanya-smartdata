@@ -2,10 +2,6 @@
 
 ### Software Associate (AI/ML) | Full Stack Developer (React, Node.js, Python)
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=tanya-smartdata&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
 ---
 
 ## 👩‍💻 About Me
@@ -109,7 +105,7 @@ I enjoy turning complex requirements into clean, maintainable, and production-re
 
 - ✅ **Ecommerce POS (i-key) — Point-of-Sale System**
   Developed scalable APIs and backend services for inventory management, billing, order processing, and reporting using Node.js, Express.js, PostgreSQL, React.js, and TypeScript.
-  
+
 - ✅ **Aesthetic Fitness — Fitness Management Application**
   Built RESTful APIs with JWT authentication, RBAC, PostgreSQL query optimization, validation, structured logging, and OpenAI integration.
 
